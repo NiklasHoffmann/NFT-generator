@@ -1,0 +1,26 @@
+{
+  "name": "mock-token-deployer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generic NFT generator and deployer for JSON-defined ERC-721 and ERC-1155 collections",
+  "scripts": {
+    "compile": "node scripts/run-hardhat.js compile",
+    "media:generate": "node scripts/generate-media.js",
+    "metadata:generate": "node scripts/generate-metadata.js",
+    "prepare:media": "node scripts/prepare-media.js",
+    "deploy": "node scripts/deploy.js",
+    "deploy:auto": "node scripts/prepare-media.js --deploy",
+    "example:media": "node scripts/generate-media.js ./configs/examples/demo-membership.erc721.example.json",
+    "example:metadata": "node scripts/generate-metadata.js ./configs/examples/demo-membership.erc721.example.json",
+    "example:prepare": "node scripts/prepare-media.js ./configs/examples/demo-membership.erc721.example.json",
+    "example:deploy:hardhat": "node scripts/deploy.js ./configs/examples/demo-membership.erc721.example.json hardhat"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}

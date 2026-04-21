@@ -1,0 +1,108 @@
+{
+  "network": "sepolia",
+  "reference": {
+    "project": "Demo Membership",
+    "mainnetContract": "",
+    "name": "Demo Membership Pass",
+    "standard": "erc721",
+    "maxSupply": "2"
+  },
+  "contracts": [
+    {
+      "standard": "erc721",
+      "name": "Demo Membership Pass",
+      "symbol": "DMP",
+      "contractURI": "",
+      "baseTokenURI": "",
+      "metadata": {
+        "mediaDir": "./media/demo-membership",
+        "outputDir": "./metadata/demo-membership",
+        "nameTemplate": "Demo Membership Pass #{tokenId}",
+        "description": "A minimal ERC-721 example collection for the public NFT generator workflow.",
+        "imageBaseURI": "ipfs://REPLACE_WITH_IMAGE_FOLDER_CID",
+        "imageFileTemplate": "pass-{tokenId}.svg",
+        "imageExtensions": [
+          ".svg",
+          ".png",
+          ".jpg",
+          ".jpeg",
+          ".webp",
+          ".gif"
+        ],
+        "animationBaseURI": "",
+        "animationFileTemplate": "",
+        "animationExtensions": [
+          ".mp4",
+          ".webm",
+          ".mov",
+          ".gif",
+          ".svg"
+        ],
+        "audioBaseURI": "",
+        "audioFileTemplate": "",
+        "audioExtensions": [
+          ".wav",
+          ".mp3",
+          ".ogg",
+          ".m4a",
+          ".aac"
+        ],
+        "externalUrlBase": "https://example.com/demo-membership/pass",
+        "attributes": [
+          {
+            "trait_type": "Collection",
+            "value": "Demo Membership"
+          },
+          {
+            "trait_type": "Network",
+            "value": "Sepolia"
+          }
+        ]
+      },
+      "display": {
+        "description": "Small ERC-721 example for validating the generator, metadata flow and deploy pipeline.",
+        "website": "https://example.com/demo-membership"
+      },
+      "mints": [
+        {
+          "tokenId": "1",
+          "tokenURI": "pass-1.json",
+          "imageFile": "pass-1.svg",
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Core"
+            },
+            {
+              "trait_type": "Access",
+              "value": "Basic"
+            }
+          ],
+          "properties": {
+            "tierSlug": "core",
+            "edition": 1
+          }
+        },
+        {
+          "tokenId": "2",
+          "tokenURI": "pass-2.json",
+          "imageFile": "pass-2.svg",
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Premium"
+            },
+            {
+              "trait_type": "Access",
+              "value": "Expanded"
+            }
+          ],
+          "properties": {
+            "tierSlug": "premium",
+            "edition": 1
+          }
+        }
+      ]
+    }
+  ]
+}

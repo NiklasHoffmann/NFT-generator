@@ -1,0 +1,166 @@
+{
+  "network": "sepolia",
+  "reference": {
+    "mainnetContract": "",
+    "name": "Signal Access Pass",
+    "standard": "erc721",
+    "maxSupply": "3"
+  },
+  "contracts": [
+    {
+      "standard": "erc721",
+      "profile": "utility-pass-role-based",
+      "name": "Signal Access Pass",
+      "symbol": "SIGPASS",
+      "contractURI": "ipfs://REPLACE_WITH_CONTRACT_METADATA_CID",
+      "baseTokenURI": "ipfs://REPLACE_WITH_TOKEN_BASE_CID/",
+      "tokenDataContract": "0x0000000000000000000000000000000000000000",
+      "minters": [],
+      "redeemers": [],
+      "metadata": {
+        "mediaDir": "./media/signal-access-pass",
+        "outputDir": "./metadata/signal-access-pass",
+        "nameTemplate": "Signal Access Pass #{tokenId}",
+        "description": "Role-aware ERC-721 utility passes for gated access workflows.",
+        "imageBaseURI": "ipfs://REPLACE_WITH_IMAGE_FOLDER_CID",
+        "imageFileTemplate": "pass-{tokenId}.svg",
+        "imageExtensions": [".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif"],
+        "animationBaseURI": "ipfs://REPLACE_WITH_ANIMATION_FOLDER_CID",
+        "animationFileTemplate": "pass-{tokenId}-motion.svg",
+        "animationExtensions": [".svg", ".gif", ".mp4", ".webm", ".mov"],
+        "audioBaseURI": "ipfs://REPLACE_WITH_AUDIO_FOLDER_CID",
+        "audioFileTemplate": "pass-{tokenId}-preview.wav",
+        "audioExtensions": [".wav", ".mp3", ".ogg", ".m4a", ".aac"],
+        "externalUrlBase": "https://example.com/signal/pass",
+        "attributes": [
+          {
+            "trait_type": "Utility Category",
+            "value": "Role-Based Access"
+          },
+          {
+            "trait_type": "Access Model",
+            "value": "Redeemable Pass"
+          },
+          {
+            "trait_type": "Network",
+            "value": "Sepolia"
+          }
+        ]
+      },
+      "contractMetadata": {
+        "outputFile": "signal-access-pass-contract.json",
+        "mediaDir": "./media/signal-access-pass",
+        "name": "Signal Access Pass",
+        "description": "A role-based ERC-721 utility pass template for access, redemption, and entitlement tracking.",
+        "imageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_IMAGE_CID",
+        "imageFile": "collection-cover.svg",
+        "bannerImageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_BANNER_CID",
+        "bannerImageFile": "collection-banner.svg",
+        "featuredImageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_FEATURED_CID",
+        "featuredImageFile": "collection-featured.svg",
+        "animationBaseURI": "ipfs://REPLACE_WITH_COLLECTION_ANIMATION_CID",
+        "animationFile": "collection-loop.svg",
+        "audioBaseURI": "ipfs://REPLACE_WITH_COLLECTION_AUDIO_CID",
+        "audioFile": "collection-preview.wav",
+        "externalLink": "https://example.com/signal",
+        "collaborators": ["Signal Systems", "Protocol Works"],
+        "seller_fee_basis_points": 0,
+        "attributes": [
+          {
+            "trait_type": "Product",
+            "value": "Operational Utility Access"
+          },
+          {
+            "trait_type": "Entitlement Scope",
+            "value": "Role-Gated"
+          }
+        ],
+        "properties": {
+          "brand": "Signal",
+          "category": "role-based-utility-pass"
+        }
+      },
+      "display": {
+        "description": "ERC-721 utility pass template for projects that need minter and redeemer roles.",
+        "website": "https://example.com/signal"
+      },
+      "mints": [
+        {
+          "creator": "0x0000000000000000000000000000000000000000",
+          "tokenId": "1",
+          "tokenURI": "pass-1.json",
+          "imageFile": "pass-1.svg",
+          "animationFile": "pass-1-motion.svg",
+          "audioFile": "pass-1-preview.wav",
+          "feeRecipients": [],
+          "feeBps": [],
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Operator"
+            },
+            {
+              "trait_type": "Entitlement Scope",
+              "value": "Dashboard"
+            }
+          ],
+          "properties": {
+            "tierSlug": "operator",
+            "edition": 1,
+            "redeemMode": "manual"
+          }
+        },
+        {
+          "creator": "0x0000000000000000000000000000000000000000",
+          "tokenId": "2",
+          "tokenURI": "pass-2.json",
+          "imageFile": "pass-2.svg",
+          "animationFile": "pass-2-motion.svg",
+          "audioFile": "pass-2-preview.wav",
+          "feeRecipients": [],
+          "feeBps": [],
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Partner"
+            },
+            {
+              "trait_type": "Entitlement Scope",
+              "value": "API Access"
+            }
+          ],
+          "properties": {
+            "tierSlug": "partner",
+            "edition": 1,
+            "redeemMode": "manual"
+          }
+        },
+        {
+          "creator": "0x0000000000000000000000000000000000000000",
+          "tokenId": "3",
+          "tokenURI": "pass-3.json",
+          "imageFile": "pass-3.svg",
+          "animationFile": "pass-3-motion.svg",
+          "audioFile": "pass-3-preview.wav",
+          "feeRecipients": [],
+          "feeBps": [],
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Founder"
+            },
+            {
+              "trait_type": "Entitlement Scope",
+              "value": "Governance"
+            }
+          ],
+          "properties": {
+            "tierSlug": "founder",
+            "edition": 1,
+            "redeemMode": "manual"
+          }
+        }
+      ]
+    }
+  ]
+}

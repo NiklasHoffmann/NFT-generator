@@ -1,0 +1,1 @@
+require("./generate-premium-svg-media");

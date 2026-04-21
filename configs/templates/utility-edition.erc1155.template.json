@@ -1,0 +1,132 @@
+{
+  "network": "sepolia",
+  "reference": {
+    "mainnetContract": "",
+    "name": "Harbor Utility Editions",
+    "standard": "erc1155",
+    "maxSupply": "350"
+  },
+  "contracts": [
+    {
+      "standard": "erc1155",
+      "profile": "utility-edition",
+      "name": "Harbor Utility Editions",
+      "symbol": "HARBORUTIL",
+      "contractURI": "ipfs://REPLACE_WITH_CONTRACT_METADATA_CID",
+      "baseURI": "ipfs://REPLACE_WITH_TOKEN_BASE_CID/",
+      "metadata": {
+        "mediaDir": "./media/harbor-utility-editions",
+        "outputDir": "./metadata/harbor-utility-editions",
+        "nameTemplate": "Harbor Utility Edition #{tokenId}",
+        "description": "ERC-1155 utility editions with complete token and collection media requirements.",
+        "imageBaseURI": "ipfs://REPLACE_WITH_IMAGE_FOLDER_CID",
+        "imageFileTemplate": "edition-{tokenId}.svg",
+        "imageExtensions": [".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif"],
+        "animationBaseURI": "ipfs://REPLACE_WITH_ANIMATION_FOLDER_CID",
+        "animationFileTemplate": "edition-{tokenId}-motion.svg",
+        "animationExtensions": [".svg", ".gif", ".mp4", ".webm", ".mov"],
+        "audioBaseURI": "ipfs://REPLACE_WITH_AUDIO_FOLDER_CID",
+        "audioFileTemplate": "edition-{tokenId}-preview.wav",
+        "audioExtensions": [".wav", ".mp3", ".ogg", ".m4a", ".aac"],
+        "externalUrlBase": "https://example.com/harbor/edition",
+        "attributes": [
+          {
+            "trait_type": "Utility Category",
+            "value": "Edition Utility"
+          },
+          {
+            "trait_type": "Access Model",
+            "value": "Shared Supply"
+          },
+          {
+            "trait_type": "Network",
+            "value": "Sepolia"
+          }
+        ]
+      },
+      "contractMetadata": {
+        "outputFile": "harbor-utility-editions-contract.json",
+        "mediaDir": "./media/harbor-utility-editions",
+        "name": "Harbor Utility Editions",
+        "description": "A reusable ERC-1155 utility edition template with mandatory image, animation, and audio assets.",
+        "imageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_IMAGE_CID",
+        "imageFile": "collection-cover.svg",
+        "bannerImageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_BANNER_CID",
+        "bannerImageFile": "collection-banner.svg",
+        "featuredImageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_FEATURED_CID",
+        "featuredImageFile": "collection-featured.svg",
+        "animationBaseURI": "ipfs://REPLACE_WITH_COLLECTION_ANIMATION_CID",
+        "animationFile": "collection-loop.svg",
+        "audioBaseURI": "ipfs://REPLACE_WITH_COLLECTION_AUDIO_CID",
+        "audioFile": "collection-preview.wav",
+        "externalLink": "https://example.com/harbor",
+        "collaborators": ["Harbor Lab"],
+        "seller_fee_basis_points": 0,
+        "attributes": [
+          {
+            "trait_type": "Product",
+            "value": "Utility Edition"
+          },
+          {
+            "trait_type": "Entitlement Scope",
+            "value": "Shared Access"
+          }
+        ],
+        "properties": {
+          "brand": "Harbor",
+          "category": "utility-edition"
+        }
+      },
+      "display": {
+        "description": "Baseline ERC-1155 utility edition template with mandatory collection-level media.",
+        "website": "https://example.com/harbor"
+      },
+      "mints": [
+        {
+          "tokenId": "1001",
+          "amount": "100",
+          "tokenURI": "edition-1001.json",
+          "imageFile": "edition-1001.svg",
+          "animationFile": "edition-1001-motion.svg",
+          "audioFile": "edition-1001-preview.wav",
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Base"
+            },
+            {
+              "trait_type": "Delivery Format",
+              "value": "Claimable Access"
+            }
+          ],
+          "properties": {
+            "tierSlug": "base",
+            "editionSize": 100
+          }
+        },
+        {
+          "tokenId": "1002",
+          "amount": "25",
+          "tokenURI": "edition-1002.json",
+          "imageFile": "edition-1002.svg",
+          "animationFile": "edition-1002-motion.svg",
+          "audioFile": "edition-1002-preview.wav",
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Priority"
+            },
+            {
+              "trait_type": "Delivery Format",
+              "value": "Priority Queue"
+            }
+          ],
+          "properties": {
+            "tierSlug": "priority",
+            "editionSize": 25
+          }
+        }
+      ]
+    }
+  ]
+}

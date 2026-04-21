@@ -1,0 +1,11 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="128" fill="#061A40"/>
+  <circle cx="256" cy="256" r="170" fill="#0A2472"/>
+  <ellipse cx="250" cy="260" rx="110" ry="65" fill="#60A5FA"/>
+  <polygon points="340,255 420,200 420,310" fill="#2563EB"/>
+  <polygon points="190,220 120,170 160,245" fill="#93C5FD"/>
+  <polygon points="190,300 120,340 165,275" fill="#93C5FD"/>
+  <circle cx="215" cy="245" r="8" fill="#031633"/>
+  <path d="M185 285 Q250 320 330 285" stroke="#031633" stroke-width="8" fill="none"/>
+  <text x="256" y="435" font-size="50" text-anchor="middle" fill="#DBEAFE" font-family="Arial, sans-serif" font-weight="bold">BFLY</text>
+</svg>

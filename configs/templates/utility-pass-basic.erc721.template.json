@@ -1,0 +1,130 @@
+{
+  "network": "sepolia",
+  "reference": {
+    "mainnetContract": "",
+    "name": "Lighthouse Utility Pass",
+    "standard": "erc721",
+    "maxSupply": "2"
+  },
+  "contracts": [
+    {
+      "standard": "erc721",
+      "profile": "utility-pass-basic",
+      "name": "Lighthouse Utility Pass",
+      "symbol": "LUP",
+      "contractURI": "ipfs://REPLACE_WITH_CONTRACT_METADATA_CID",
+      "baseTokenURI": "ipfs://REPLACE_WITH_TOKEN_BASE_CID/",
+      "metadata": {
+        "mediaDir": "./media/lighthouse-utility-pass",
+        "outputDir": "./metadata/lighthouse-utility-pass",
+        "nameTemplate": "Lighthouse Utility Pass #{tokenId}",
+        "description": "General-purpose ERC-721 utility passes with a complete media stack.",
+        "imageBaseURI": "ipfs://REPLACE_WITH_IMAGE_FOLDER_CID",
+        "imageFileTemplate": "pass-{tokenId}.svg",
+        "imageExtensions": [".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif"],
+        "animationBaseURI": "ipfs://REPLACE_WITH_ANIMATION_FOLDER_CID",
+        "animationFileTemplate": "pass-{tokenId}-motion.svg",
+        "animationExtensions": [".svg", ".gif", ".mp4", ".webm", ".mov"],
+        "audioBaseURI": "ipfs://REPLACE_WITH_AUDIO_FOLDER_CID",
+        "audioFileTemplate": "pass-{tokenId}-preview.wav",
+        "audioExtensions": [".wav", ".mp3", ".ogg", ".m4a", ".aac"],
+        "externalUrlBase": "https://example.com/lighthouse/pass",
+        "attributes": [
+          {
+            "trait_type": "Utility Category",
+            "value": "Access Pass"
+          },
+          {
+            "trait_type": "Access Model",
+            "value": "Single Holder"
+          },
+          {
+            "trait_type": "Network",
+            "value": "Sepolia"
+          }
+        ]
+      },
+      "contractMetadata": {
+        "outputFile": "lighthouse-utility-pass-contract.json",
+        "mediaDir": "./media/lighthouse-utility-pass",
+        "name": "Lighthouse Utility Pass",
+        "description": "A reusable ERC-721 utility pass template with mandatory static, animated, and audio media.",
+        "imageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_IMAGE_CID",
+        "imageFile": "collection-cover.svg",
+        "bannerImageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_BANNER_CID",
+        "bannerImageFile": "collection-banner.svg",
+        "featuredImageBaseURI": "ipfs://REPLACE_WITH_COLLECTION_FEATURED_CID",
+        "featuredImageFile": "collection-featured.svg",
+        "animationBaseURI": "ipfs://REPLACE_WITH_COLLECTION_ANIMATION_CID",
+        "animationFile": "collection-loop.svg",
+        "audioBaseURI": "ipfs://REPLACE_WITH_COLLECTION_AUDIO_CID",
+        "audioFile": "collection-preview.wav",
+        "externalLink": "https://example.com/lighthouse",
+        "collaborators": ["Lighthouse Studio"],
+        "seller_fee_basis_points": 0,
+        "attributes": [
+          {
+            "trait_type": "Product",
+            "value": "Utility Membership"
+          },
+          {
+            "trait_type": "Entitlement Scope",
+            "value": "General Access"
+          }
+        ],
+        "properties": {
+          "brand": "Lighthouse",
+          "category": "general-utility-pass"
+        }
+      },
+      "display": {
+        "description": "Baseline ERC-721 utility pass template with the mandatory media contract.",
+        "website": "https://example.com/lighthouse"
+      },
+      "mints": [
+        {
+          "tokenId": "1",
+          "tokenURI": "pass-1.json",
+          "imageFile": "pass-1.svg",
+          "animationFile": "pass-1-motion.svg",
+          "audioFile": "pass-1-preview.wav",
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Core"
+            },
+            {
+              "trait_type": "Delivery Format",
+              "value": "Digital"
+            }
+          ],
+          "properties": {
+            "tierSlug": "core",
+            "edition": 1
+          }
+        },
+        {
+          "tokenId": "2",
+          "tokenURI": "pass-2.json",
+          "imageFile": "pass-2.svg",
+          "animationFile": "pass-2-motion.svg",
+          "audioFile": "pass-2-preview.wav",
+          "attributes": [
+            {
+              "trait_type": "Tier",
+              "value": "Premium"
+            },
+            {
+              "trait_type": "Delivery Format",
+              "value": "Digital"
+            }
+          ],
+          "properties": {
+            "tierSlug": "premium",
+            "edition": 1
+          }
+        }
+      ]
+    }
+  ]
+}
