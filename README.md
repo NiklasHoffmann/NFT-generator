@@ -148,6 +148,12 @@ Fuer Collections mit verpflichtendem Medienstack und klaren Profilregeln:
 Details stehen in `docs/utility-token-standards.md`.
 Die konkrete Ausfuellhilfe steht in `docs/filling-utility-templates.md`.
 
+## Lizenz
+
+Das komplette Repository steht unter der Apache License 2.0, sofern bei einzelnen Dateien oder Inhalten nichts anderes vermerkt ist.
+
+Siehe `LICENSE`.
+
 ## Wichtige Ausgabeordner
 
 - `media/`: lokal erzeugte oder abgelegte Token- und Collection-Medien

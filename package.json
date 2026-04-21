@@ -2,6 +2,7 @@
   "name": "mock-token-deployer",
   "version": "1.0.0",
   "private": true,
+  "license": "Apache-2.0",
   "description": "Generic NFT generator and deployer for JSON-defined ERC-721 and ERC-1155 collections",
   "scripts": {
     "compile": "node scripts/run-hardhat.js compile",
